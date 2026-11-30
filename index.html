@@ -52,6 +52,9 @@
   "Bordereau de pièces prêt à déposer (e-Barreau, DPA-Deposit)",
   "Modèles de courriers et d'actes",
   "Journal d'activité du cabinet",
+  "Lecture des documents sur l'appareil : nom, audience, dates limites, parties d'un acte",
+  "Saisie du temps en clair, au clavier ou à la voix",
+  "Recherche dans le contenu des documents, scans compris",
   "Chiffrement de bout en bout"
  ],
  "countriesSupported": "FR, BE, LU, CH",
@@ -134,6 +137,14 @@
    "acceptedAnswer": {
     "@type": "Answer",
     "text": "Oui. Solavo fonctionne hors ligne par défaut et synchronise vos appareils par iCloud dès que le réseau revient."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Solavo utilise-t-il l'intelligence artificielle ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Oui, pour lire vos documents, et seulement sur votre appareil. Solavo propose le nom d'un PDF ou d'un scan, l'audience et les dates limites qu'il annonce, ou les parties d'une assignation pour ouvrir le dossier ; vous validez chaque proposition. Cette lecture passe par Apple Intelligence, sur les appareils qui en disposent : le document ne quitte pas l'appareil et rien n'est envoyé à un serveur. Solavo ne confie à l'IA ni la rédaction de vos actes ni la recherche juridique."
    }
   }
  ]
@@ -346,7 +357,7 @@ a:hover { color: #2B8556; }
         <div style="flex: 1 1 250px; min-width: 0; background: #FFF; border: 1px solid #E6E1D0; border-radius: 18px; padding: 26px; display: flex; flex-direction: column; gap: 12px">
           <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2B8556" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><rect x="4" y="10" width="16" height="10" rx="2"></rect><path d="M8 10V7a4 4 0 0 1 8 0v3"></path></svg>
           <div style="font-weight: 600; font-size: 18px">Pièces &amp; coffre chiffré</div>
-          <div style="font-size: 14.5px; line-height: 1.55; color: #4E5C50">Scannez une pièce au téléphone, tamponnez-la « Pièce n° 3 », communiquez le bordereau. Chaque document est chiffré avant de quitter l'appareil, et l'espace client en ligne tient votre client informé — sans pièce jointe qui traîne dans un e-mail.</div>
+          <div style="font-size: 14.5px; line-height: 1.55; color: #4E5C50">Scannez une pièce au téléphone, tamponnez-la « Pièce n° 3 », communiquez le bordereau. Solavo lit le document sur l'appareil et propose son nom, l'audience et les dates limites qu'il annonce : vous validez. Chaque document est chiffré avant de quitter l'appareil, et l'espace client en ligne tient votre client informé — sans pièce jointe qui traîne dans un e-mail.</div>
         </div>
       </div>
       <div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center">
@@ -357,6 +368,10 @@ a:hover { color: #2B8556; }
         <span style="border: 1px solid #E6E1D0; border-radius: 999px; padding: 7px 14px; font-size: 13.5px; font-weight: 500; color: #4E5C50; white-space: nowrap">Modèles de courriers et d'actes</span>
         <span style="border: 1px solid #E6E1D0; border-radius: 999px; padding: 7px 14px; font-size: 13.5px; font-weight: 500; color: #4E5C50; white-space: nowrap">Classement des courriels</span>
         <span style="border: 1px solid #E6E1D0; border-radius: 999px; padding: 7px 14px; font-size: 13.5px; font-weight: 500; color: #4E5C50; white-space: nowrap">Journal d'activité</span>
+        <span style="border: 1px solid #E6E1D0; border-radius: 999px; padding: 7px 14px; font-size: 13.5px; font-weight: 500; color: #4E5C50; white-space: nowrap">Lecture des documents sur l'appareil</span>
+        <span style="border: 1px solid #E6E1D0; border-radius: 999px; padding: 7px 14px; font-size: 13.5px; font-weight: 500; color: #4E5C50; white-space: nowrap">Dossier ouvert d'après un acte</span>
+        <span style="border: 1px solid #E6E1D0; border-radius: 999px; padding: 7px 14px; font-size: 13.5px; font-weight: 500; color: #4E5C50; white-space: nowrap">Saisie du temps en clair</span>
+        <span style="border: 1px solid #E6E1D0; border-radius: 999px; padding: 7px 14px; font-size: 13.5px; font-weight: 500; color: #4E5C50; white-space: nowrap">Recherche dans les documents</span>
         <span style="border: 1px solid #E6E1D0; border-radius: 999px; padding: 7px 14px; font-size: 13.5px; font-weight: 500; color: #4E5C50; white-space: nowrap">Nom du client à l'appel</span>
         <span style="border: 1px solid #E6E1D0; border-radius: 999px; padding: 7px 14px; font-size: 13.5px; font-weight: 500; color: #4E5C50; white-space: nowrap">Rentabilité par client, dossier et matière</span>
         <span style="border: 1px solid #E6E1D0; border-radius: 999px; padding: 7px 14px; font-size: 13.5px; font-weight: 500; color: #4E5C50; white-space: nowrap">Convention d'honoraires signée à distance</span>
@@ -574,6 +589,10 @@ a:hover { color: #2B8556; }
         <div style="flex: 1 1 440px; min-width: 0; background: #FFF; border: 1px solid #E6E1D0; border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
           <h3 style="margin: 0; font-weight: 600; font-size: 17px; color: #16281D">Peut-on travailler hors ligne, au tribunal ?</h3>
           <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4E5C50">Oui. Solavo fonctionne hors ligne par défaut et synchronise vos appareils par iCloud dès que le réseau revient.</p>
+        </div>
+        <div style="flex: 1 1 440px; min-width: 0; background: #FFF; border: 1px solid #E6E1D0; border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
+          <h3 style="margin: 0; font-weight: 600; font-size: 17px; color: #16281D">Solavo utilise-t-il l'intelligence artificielle ?</h3>
+          <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4E5C50">Oui, pour lire vos documents, et seulement sur votre appareil. Solavo propose le nom d'un PDF ou d'un scan, l'audience et les dates limites qu'il annonce, ou les parties d'une assignation pour ouvrir le dossier ; vous validez chaque proposition. Cette lecture passe par Apple Intelligence, sur les appareils qui en disposent : le document ne quitte pas l'appareil et rien n'est envoyé à un serveur. Solavo ne confie à l'IA ni la rédaction de vos actes ni la recherche juridique.</p>
         </div>
       </div>
     </div>

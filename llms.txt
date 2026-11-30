@@ -25,6 +25,10 @@ English summary: Solavo is a law practice management app for lawyers, native to 
 - Communication de pièces : pièces numérotées et tamponnées, bordereau, et archive « Prêt à déposer » au format du pays (envois de 9 Mo au plus pour e-Barreau, un fichier par pièce pour DPA-Deposit, farde à imprimer au Luxembourg, bordereau PDF/A en Suisse). Solavo prépare les fichiers, il ne dépose pas à la place de l'avocat.
 - Courriers et actes : modèles à compléter (mise en demeure, lettre officielle au confrère, trame de conclusions, pouvoir) ; classement d'un courriel dans un dossier, en PDF lisible avec ses pièces jointes.
 - Journal d'activité : trace de qui a fait quoi et quand (dossiers, temps, factures, règlements, fonds de tiers, pièces, audiences, tâches), filtrable et exportable ; trace interne, non horodatée par un tiers.
+- Lecture des documents : Solavo lit un PDF ou un scan et propose son nom (type, date, auteur), l'audience et les dates limites qu'il annonce ; il propose aussi le client, l'adversaire et l'avocat adverse d'après une assignation ou un jugement, pour ouvrir le dossier. L'avocat valide chaque proposition. La lecture passe par Apple Intelligence, sur l'appareil (appareils compatibles, iOS 26 ou macOS 26 au moins) : le document ne quitte pas l'appareil. Solavo ne rédige pas d'actes par IA et ne fait pas de recherche juridique.
+- Saisie du temps en clair : « tél Tanguy hier 20 min », tapé ou dicté, remplit le dossier, la prestation, la durée et la date ; le tableau de bord signale les dossiers travaillés sans temps saisi.
+- Recherche : dans le contenu des documents, scans compris.
+- Factures reçues : un PDF ou un scan de facture fournisseur pré-remplit la saisie.
 - Appels (iPhone) : durée d'un appel proposée à la saisie sur un dossier ; nom du client affiché sur l'écran d'appel.
 - Dossiers : clients particuliers et sociétés, conflits d'intérêts, vigilance LCB-FT, pièces scannées, convention d'honoraires signée à distance, aide juridictionnelle et pro deo.
 - Comptabilité : exports FEC et journaux, aide aux déclarations de TVA et à la 2035 (France), plans comptables PCMN (Belgique) et PCN (Luxembourg), décompte TVA AFC (Suisse).
