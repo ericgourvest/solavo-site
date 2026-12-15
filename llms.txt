@@ -39,6 +39,7 @@ English summary: Solavo is a law practice management app for lawyers, native to 
 ## Liens
 
 - [Site officiel](https://solavo.fr/)
+- [Solavo en bref : pour qui, sur quels appareils, à quel prix, facture électronique, intelligence artificielle, e-Barreau (fiche en questions et réponses)](https://solavo.fr/solavo-en-bref.html)
 - [Guide d'utilisation de Solavo (fiches pratiques)](https://solavo.fr/guide.html)
 - [Dictionnaire des fonctions de Solavo, de A à Z (107 termes définis, avec leurs synonymes)](https://solavo.fr/dictionnaire.html)
 - [Guide : facture électronique et cabinets d'avocats (2026-2027)](https://solavo.fr/guide-facture-electronique-avocats.html)
