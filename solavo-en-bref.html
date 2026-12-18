@@ -22,7 +22,7 @@
  "inLanguage": "fr",
  "url": "https://solavo.fr/solavo-en-bref.html",
  "name": "Solavo en bref : pour qui, sur quels appareils, à quel prix",
- "dateModified": "2026-12-15",
+ "dateModified": "2026-12-18",
  "mainEntity": [
   {
    "@type": "Question",
@@ -66,10 +66,34 @@
   },
   {
    "@type": "Question",
+   "name": "Solavo permet-il de payer les fournisseurs ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Solavo prépare les virements, l'avocat les valide à sa banque. Pour les factures choisies, il crée un fichier de virements SEPA à déposer sur l'espace en ligne de la banque ; pour une seule facture, il affiche un QR code de virement. Il signale un IBAN différent des factures précédentes du fournisseur, signe possible d'une fraude. Certaines banques réservent le dépôt de fichiers à une offre professionnelle. Cette fonction n'est pas proposée aux cabinets suisses."
+   }
+  },
+  {
+   "@type": "Question",
    "name": "Solavo utilise-t-il l'intelligence artificielle ?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Oui, avec Apple Intelligence, et seulement sur l'appareil. Solavo propose le nom d'un PDF ou d'un scan, l'audience et les dates limites qu'il annonce, les parties d'une assignation pour ouvrir le dossier, le nom du fournisseur d'une facture reçue, la désignation des pièces d'un bordereau, le dossier d'une note de temps ou d'un courriel. Dans tous les cas, il relève ce qui est écrit ou choisit dans les listes du cabinet, et l'avocat valide."
+    "text": "Oui, avec Apple Intelligence, sur l'appareil. Solavo propose le nom d'un PDF ou d'un scan, l'audience et les dates limites qu'il annonce, les parties d'une assignation pour ouvrir le dossier, le nom du fournisseur d'une facture reçue, la désignation des pièces d'un bordereau, le dossier d'une note de temps ou d'un courriel. Il relève ce qui est écrit ou choisit dans les listes du cabinet, et l'avocat valide. Il ne forme une phrase qu'à un endroit : la note d'un temps passé, mise au propre avec les mots de l'avocat ; Solavo refuse tout ajout, et l'avocat utilise la phrase ou garde son texte."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Un assistant comme Claude peut-il consulter Solavo ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Oui, sur Mac, si l'avocat l'autorise : ce réglage est éteint au départ. L'app Claude, installée sur le même Mac, consulte alors les dossiers, les audiences et dates limites, les temps saisis et les factures à encaisser. Si l'avocat l'autorise aussi, elle propose un temps, une tâche, une date limite ou une audience, qu'il accepte ou écarte dans Solavo. Elle ne reçoit ni les notes, ni les documents, ni les coordonnées des clients, et les noms des parties sont remplacés par des codes, sauf choix contraire de l'avocat (un nom inconnu de Solavo, cité dans un libellé, reste lisible). Ce qu'elle lit est envoyé à son éditeur : c'est la seule exception à la règle de l'IA sur l'appareil, et l'avocat doit vérifier les engagements de cet éditeur au regard du secret professionnel."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Comment Solavo classe-t-il les courriels ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "L'avocat envoie le message à Solavo, qui propose le dossier d'après l'adresse de l'expéditeur : client, autre interlocuteur ou avocat adverse. Si le client a plusieurs dossiers, la référence, le numéro de rôle ou l'adversaire cité désigne le bon ; sinon, l'avocat choisit. Le courriel est rangé en PDF. Solavo ne se connecte pas à la boîte aux lettres : il ne voit que les messages qu'on lui remet."
    }
   },
   {
@@ -247,12 +271,12 @@ footer a { color: #7D8878; }
 <article>
 <div class="surtitre">Fiche</div>
 <h1>Solavo en bref : pour qui, sur quels appareils, à quel prix</h1>
-<div class="meta">Par Eric Gourvest · Mis à jour le 15 décembre 2026 · Lecture : 3 minutes</div>
+<div class="meta">Par Eric Gourvest · Mis à jour le 18 décembre 2026 · Lecture : 3 minutes</div>
 <p class="chapeau">Les réponses courtes aux questions qu'un cabinet se pose avant de choisir son logiciel : pour qui est fait Solavo, sur quels appareils, à quel prix, avec quelle facture électronique et quelle intelligence artificielle. Chaque réponse dit aussi ce que Solavo ne fait pas.</p>
 <h2 id="l-essentiel-en-un-tableau">L'essentiel en un tableau</h2>
-<div class="tableau"><table><thead><tr><th>Critère</th><th>Solavo</th></tr></thead><tbody><tr><td>Type de logiciel</td><td>App native pour Mac, iPhone, iPad et Apple Watch ; pas de version Windows, Android ni web</td></tr><tr><td>Taille du cabinet</td><td>De l'avocat seul au cabinet de 30 utilisateurs, avec rôles associé, collaborateur, secrétariat</td></tr><tr><td>Prix (France, TTC)</td><td>29 € par mois pour un avocat, puis 24 € par mois par utilisateur ajouté ; 14 jours d'essai gratuit</td></tr><tr><td>Facture électronique</td><td>Factur-X avec connexion directe à la plateforme agréée (France), Peppol (Belgique), QR-facture (Suisse)</td></tr><tr><td>Intelligence artificielle</td><td>Apple Intelligence, sur l'appareil seulement ; Solavo propose, l'avocat valide</td></tr><tr><td>e-Barreau, RPVA</td><td>Dépôt préparé : pièces numérotées et tamponnées, bordereau, archive « Prêt à déposer » ; l'avocat dépose lui-même ; liaison directe prévue, demandée au CNB</td></tr><tr><td>Données</td><td>Dans l'iCloud du cabinet, chiffrées de bout en bout ; Solavo n'a pas de serveur</td></tr><tr><td>Pays</td><td>France, Belgique, Luxembourg, Suisse</td></tr></tbody></table></div>
+<div class="tableau"><table><thead><tr><th>Critère</th><th>Solavo</th></tr></thead><tbody><tr><td>Type de logiciel</td><td>App native pour Mac, iPhone, iPad et Apple Watch ; pas de version Windows, Android ni web</td></tr><tr><td>Taille du cabinet</td><td>De l'avocat seul au cabinet de 30 utilisateurs, avec rôles associé, collaborateur, secrétariat</td></tr><tr><td>Prix (France, TTC)</td><td>29 € par mois pour un avocat, puis 24 € par mois par utilisateur ajouté ; 14 jours d'essai gratuit</td></tr><tr><td>Facture électronique</td><td>Factur-X avec connexion directe à la plateforme agréée (France), Peppol (Belgique), QR-facture (Suisse)</td></tr><tr><td>Intelligence artificielle</td><td>Apple Intelligence, sur l'appareil ; Solavo propose, l'avocat valide. Sur Mac, un assistant comme Claude peut consulter le cabinet si l'avocat l'autorise</td></tr><tr><td>e-Barreau, RPVA</td><td>Dépôt préparé : pièces numérotées et tamponnées, bordereau, archive « Prêt à déposer » ; l'avocat dépose lui-même ; liaison directe prévue, demandée au CNB</td></tr><tr><td>Données</td><td>Dans l'iCloud du cabinet, chiffrées de bout en bout ; Solavo n'a pas de serveur</td></tr><tr><td>Pays</td><td>France, Belgique, Luxembourg, Suisse</td></tr></tbody></table></div>
 <nav class="sommaire" aria-label="Sommaire"><b>Sommaire</b><ol>
-<li><a href="#qu-est-ce-que-solavo">Qu'est-ce que Solavo ?</a></li><li><a href="#solavo-est-il-reserve-a-l-avocat-qui-exerce-seul">Solavo est-il réservé à l'avocat qui exerce seul ?</a></li><li><a href="#sur-quels-appareils-fonctionne-solavo">Sur quels appareils fonctionne Solavo ?</a></li><li><a href="#combien-coute-solavo">Combien coûte Solavo ?</a></li><li><a href="#solavo-gere-t-il-la-facture-electronique">Solavo gère-t-il la facture électronique ?</a></li><li><a href="#solavo-utilise-t-il-l-intelligence-artificielle">Solavo utilise-t-il l'intelligence artificielle ?</a></li><li><a href="#comment-solavo-prepare-t-il-le-depot-sur-e-barreau-rpva">Comment Solavo prépare-t-il le dépôt sur e-Barreau (RPVA) ?</a></li><li><a href="#ou-sont-stockees-les-donnees-du-cabinet">Où sont stockées les données du cabinet ?</a></li><li><a href="#dans-quels-pays-solavo-s-applique-t-il">Dans quels pays Solavo s'applique-t-il ?</a></li><li><a href="#ce-que-solavo-ne-fait-pas">Ce que Solavo ne fait pas</a></li>
+<li><a href="#qu-est-ce-que-solavo">Qu'est-ce que Solavo ?</a></li><li><a href="#solavo-est-il-reserve-a-l-avocat-qui-exerce-seul">Solavo est-il réservé à l'avocat qui exerce seul ?</a></li><li><a href="#sur-quels-appareils-fonctionne-solavo">Sur quels appareils fonctionne Solavo ?</a></li><li><a href="#combien-coute-solavo">Combien coûte Solavo ?</a></li><li><a href="#solavo-gere-t-il-la-facture-electronique">Solavo gère-t-il la facture électronique ?</a></li><li><a href="#solavo-permet-il-de-payer-les-fournisseurs">Solavo permet-il de payer les fournisseurs ?</a></li><li><a href="#solavo-utilise-t-il-l-intelligence-artificielle">Solavo utilise-t-il l'intelligence artificielle ?</a></li><li><a href="#un-assistant-comme-claude-peut-il-consulter-solavo">Un assistant comme Claude peut-il consulter Solavo ?</a></li><li><a href="#comment-solavo-classe-t-il-les-courriels">Comment Solavo classe-t-il les courriels ?</a></li><li><a href="#comment-solavo-prepare-t-il-le-depot-sur-e-barreau-rpva">Comment Solavo prépare-t-il le dépôt sur e-Barreau (RPVA) ?</a></li><li><a href="#ou-sont-stockees-les-donnees-du-cabinet">Où sont stockées les données du cabinet ?</a></li><li><a href="#dans-quels-pays-solavo-s-applique-t-il">Dans quels pays Solavo s'applique-t-il ?</a></li><li><a href="#ce-que-solavo-ne-fait-pas">Ce que Solavo ne fait pas</a></li>
 </ol></nav>
 <h2 id="qu-est-ce-que-solavo">Qu'est-ce que Solavo ?</h2>
 <p>Solavo est un logiciel de gestion de cabinet d'avocat pour Mac, iPhone, iPad et Apple Watch. Il réunit le temps passé, la facturation et les relances, les audiences et les délais de procédure, les dossiers et les clients. Il est disponible sur l'App Store en France, en Belgique, au Luxembourg et en Suisse.</p>
@@ -264,8 +288,14 @@ footer a { color: #7D8878; }
 <p>29 € TTC par mois pour un avocat, puis 24 € par mois par utilisateur ajouté, jusqu'à 30 utilisateurs (exemple : 77 € par mois pour 3 utilisateurs). L'abonnement annuel offre deux mois, jusqu'à 5 utilisateurs. L'abonnement passe par l'App Store, après 14 jours d'essai gratuit et sans engagement. Ces prix sont ceux de la France ; le prix exact de chaque pays s'affiche dans l'App Store.</p>
 <h2 id="solavo-gere-t-il-la-facture-electronique">Solavo gère-t-il la facture électronique ?</h2>
 <p>Oui. En France, Solavo produit des factures Factur-X et les envoie à la plateforme agréée du cabinet par une connexion directe (norme AFNOR XP Z12-013 ; première plateforme essayée : SUPER PDP), ou les dépose par un export mensuel. En Belgique, les factures Peppol partent par le point d'accès du cabinet (premier essayé : Recommand). En Suisse, Solavo produit la QR-facture. Il calcule aussi les relances, les pénalités et les intérêts légaux.</p>
+<h2 id="solavo-permet-il-de-payer-les-fournisseurs">Solavo permet-il de payer les fournisseurs ?</h2>
+<p>Solavo prépare les virements, l'avocat les valide à sa banque. Pour les factures choisies, il crée un fichier de virements SEPA à déposer sur l'espace en ligne de la banque ; pour une seule facture, il affiche un QR code de virement. Il signale un IBAN différent des factures précédentes du fournisseur, signe possible d'une fraude. Certaines banques réservent le dépôt de fichiers à une offre professionnelle. Cette fonction n'est pas proposée aux cabinets suisses.</p>
 <h2 id="solavo-utilise-t-il-l-intelligence-artificielle">Solavo utilise-t-il l'intelligence artificielle ?</h2>
-<p>Oui, avec Apple Intelligence, et seulement sur l'appareil. Solavo propose le nom d'un PDF ou d'un scan, l'audience et les dates limites qu'il annonce, les parties d'une assignation pour ouvrir le dossier, le nom du fournisseur d'une facture reçue, la désignation des pièces d'un bordereau, le dossier d'une note de temps ou d'un courriel. Dans tous les cas, il relève ce qui est écrit ou choisit dans les listes du cabinet, et l'avocat valide.</p>
+<p>Oui, avec Apple Intelligence, sur l'appareil. Solavo propose le nom d'un PDF ou d'un scan, l'audience et les dates limites qu'il annonce, les parties d'une assignation pour ouvrir le dossier, le nom du fournisseur d'une facture reçue, la désignation des pièces d'un bordereau, le dossier d'une note de temps ou d'un courriel. Il relève ce qui est écrit ou choisit dans les listes du cabinet, et l'avocat valide. Il ne forme une phrase qu'à un endroit : la note d'un temps passé, mise au propre avec les mots de l'avocat ; Solavo refuse tout ajout, et l'avocat utilise la phrase ou garde son texte.</p>
+<h2 id="un-assistant-comme-claude-peut-il-consulter-solavo">Un assistant comme Claude peut-il consulter Solavo ?</h2>
+<p>Oui, sur Mac, si l'avocat l'autorise : ce réglage est éteint au départ. L'app Claude, installée sur le même Mac, consulte alors les dossiers, les audiences et dates limites, les temps saisis et les factures à encaisser. Si l'avocat l'autorise aussi, elle propose un temps, une tâche, une date limite ou une audience, qu'il accepte ou écarte dans Solavo. Elle ne reçoit ni les notes, ni les documents, ni les coordonnées des clients, et les noms des parties sont remplacés par des codes, sauf choix contraire de l'avocat (un nom inconnu de Solavo, cité dans un libellé, reste lisible). Ce qu'elle lit est envoyé à son éditeur : c'est la seule exception à la règle de l'IA sur l'appareil, et l'avocat doit vérifier les engagements de cet éditeur au regard du secret professionnel.</p>
+<h2 id="comment-solavo-classe-t-il-les-courriels">Comment Solavo classe-t-il les courriels ?</h2>
+<p>L'avocat envoie le message à Solavo, qui propose le dossier d'après l'adresse de l'expéditeur : client, autre interlocuteur ou avocat adverse. Si le client a plusieurs dossiers, la référence, le numéro de rôle ou l'adversaire cité désigne le bon ; sinon, l'avocat choisit. Le courriel est rangé en PDF. Solavo ne se connecte pas à la boîte aux lettres : il ne voit que les messages qu'on lui remet.</p>
 <h2 id="comment-solavo-prepare-t-il-le-depot-sur-e-barreau-rpva">Comment Solavo prépare-t-il le dépôt sur e-Barreau (RPVA) ?</h2>
 <p>Solavo prépare le dépôt : il numérote et tamponne les pièces, produit le bordereau, et fabrique une archive « Prêt à déposer » au format du pays (pour e-Barreau, des envois de 9 Mo au plus). L'avocat dépose ensuite lui-même, par son accès habituel : Solavo n'a pas encore de liaison directe avec e-Barreau, le RPVA ni DPA-Deposit. La liaison avec e-Barreau est prévue : l'accès à son interface a été demandé au Conseil national des barreaux en décembre 2026, et elle dépend de sa réponse.</p>
 <h2 id="ou-sont-stockees-les-donnees-du-cabinet">Où sont stockées les données du cabinet ?</h2>
@@ -280,7 +310,7 @@ footer a { color: #7D8878; }
 <a class="bouton" href="https://apps.apple.com/fr/app/solavo/id6821729358">Télécharger dans l'App Store</a>
 </section>
 <nav class="sommaire alire" aria-label="À lire aussi"><b>À lire aussi</b><ul><li><a href="guide.html">Le guide d'utilisation de Solavo</a></li><li><a href="dictionnaire.html">Le dictionnaire des fonctions de Solavo, de A à Z</a></li><li><a href="guide-facture-electronique-avocats.html">Facture électronique et cabinets d'avocats : le guide 2026-2027</a></li><li><a href="contestation-honoraires-avocat.html">Contestation d'honoraires devant le bâtonnier : procédure et dossier à produire</a></li><li><a href="depot-pieces-voie-electronique.html">Déposer ses pièces par voie électronique : France, Belgique, Luxembourg, Suisse</a></li><li><a href="fonds-de-tiers-avocat.html">Fonds de tiers de l'avocat : tenir le compte par dossier</a></li><li><a href="convention-honoraires-avocat.html">Convention d'honoraires de l'avocat : ce qu'elle doit contenir</a></li><li><a href="cout-plateforme-agreee-avocats.html">Plateforme agréée : ce que coûte la facture électronique à un cabinet</a></li></ul></nav>
-<p class="sources">Cette fiche décrit Solavo tel qu'il est en vente au 15 décembre 2026. Les prix sont ceux de l'App Store en France, toutes taxes comprises.</p>
+<p class="sources">Cette fiche décrit Solavo tel qu'il est en vente au 18 décembre 2026. Les prix sont ceux de l'App Store en France, toutes taxes comprises.</p>
 </article>
 </main>
 <footer><div>
