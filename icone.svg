@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Solavo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2b8556"/>
+      <stop offset="1" stop-color="#114a2e"/>
+    </linearGradient>
+    <linearGradient id="robe" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1c1c1c"/>
+      <stop offset="1" stop-color="#050505"/>
+    </linearGradient>
+    <clipPath id="dial">
+      <circle cx="256" cy="283" r="179"/>
+    </clipPath>
+  </defs>
+
+  <!-- Fond vert anglais -->
+  <rect width="512" height="512" fill="url(#bg)"/>
+
+  <!-- Couronne et poussoir du chronomètre -->
+  <rect x="244" y="54" width="24" height="34" fill="#d9b45a"/>
+  <rect x="222" y="36" width="68" height="27" rx="6" fill="#d9b45a"/>
+  <rect x="388" y="123" width="30" height="20" rx="4" fill="#d9b45a" transform="rotate(45 403 133)"/>
+
+  <!-- Cadran -->
+  <circle cx="256" cy="283" r="191" fill="#124a2d" stroke="#d9b45a" stroke-width="26"/>
+
+  <!-- Robe et rabat, limités au cadran -->
+  <g clip-path="url(#dial)">
+    <ellipse cx="256" cy="481" rx="240" ry="176" fill="url(#robe)"/>
+    <path d="M218 300 H253 L250 470 H206 Z" fill="#f7f5ee"/>
+    <path d="M259 300 H294 L306 470 H262 Z" fill="#f7f5ee"/>
+    <rect x="210" y="285" width="92" height="25" rx="6" fill="#f7f5ee"/>
+  </g>
+
+  <!-- Repères et aiguille -->
+  <g stroke="#d9b45a" stroke-linecap="round">
+    <line x1="256" y1="124" x2="256" y2="147" stroke-width="8"/>
+    <line x1="115" y1="283" x2="137" y2="283" stroke-width="8"/>
+    <line x1="375" y1="283" x2="397" y2="283" stroke-width="8"/>
+    <line x1="256" y1="205" x2="314" y2="153" stroke-width="10"/>
+  </g>
+  <circle cx="256" cy="205" r="13" fill="#d9b45a"/>
+</svg>
